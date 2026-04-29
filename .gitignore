@@ -2,3 +2,6 @@
 /.dvc
 .gitignore
 .dvc
+!.dvc
+/dataset
+.dvc/config 
